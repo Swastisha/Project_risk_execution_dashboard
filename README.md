@@ -1,4 +1,7 @@
-
+> ### 🛑 Copyright Notice
+> **© 2026 Swastisha. All rights reserved.**  
+> This documentation, dashboard design, and associated code are created solely for evaluation by hiring teams. No part of this repository may be copied, distributed, reproduced, or used by other candidates or third parties for professional or personal gain.
+---
 Project Title - Project Performance & Execution Risk Dashboard (2015 - 2025)
 Project Description - This is a hypothetical dataset of a hi-tech manufacturing and engineering firm.
  The aim of this dataset is to build a dashboard that will track a decade of project data (2015-2025) to evaluate project performance, timelines and execution risk across its public and private sector clients.
