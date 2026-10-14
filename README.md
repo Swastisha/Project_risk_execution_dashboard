@@ -1,6 +1,8 @@
-> ### 🛑 Copyright Notice
-> **© 2026 Swastisha. All rights reserved.**  
-> This documentation, dashboard design, and associated code are created solely for evaluation by hiring teams. No part of this repository may be copied, distributed, reproduced, or used by other candidates or third parties for professional or personal gain.
+ # 🛑 Copyright & Usage Notice
+> **© 2026 Swastisha. All rights reserved.**.
+> This repository, including the `Project_risk_execution_dashboard` design, data models, documentation, and associated files, is the exclusive intellectual property of the author.
+> * **Hiring Teams & Reviewers:** Permission is granted strictly for the evaluation of my job application. You are welcome to review the repository layout, files, and markdown structure for grading purposes.
+> * **Other Candidates:** No part of this repository may be copied, cloned, forked, redistributed, or reproduced for any personal, professional, or career advancement purposes. Plagiarism will be reported immediately to the hiring platform and relevant HR departments.
 ---
 Project Title - Project Performance & Execution Risk Dashboard (2015 - 2025)
 Project Description - This is a hypothetical dataset of a hi-tech manufacturing and engineering firm.
